@@ -1,0 +1,8 @@
+PHONE-ONLY BUILD GUIDE
+
+This project currently does not include the Gradle Wrapper files, so the GitHub workflow needs one small setup step before it can build:
+- A Gradle wrapper (gradlew, gradlew.bat, gradle/wrapper/gradle-wrapper.jar, gradle-wrapper.properties) must be generated.
+- Easiest reliable route: open this project in an Android IDE that can generate the Gradle wrapper, or ask someone with Android Studio to generate the wrapper once.
+- Then upload the complete project to a GitHub repository. Open the Actions tab, run "Build Road Rider APK", and download the RoadRider-debug-apk artifact from the completed workflow.
+
+This ZIP is an Android Studio project source, not an installable APK. A successful build has not yet been performed.
